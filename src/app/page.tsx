@@ -4,7 +4,7 @@ import { useState } from "react";
 export default function Page(){
   const [page,setPage]=useState("home");
 
-  const img={
+  const img: Record<string, string>={
     home:"https://images.unsplash.com/photo-1568605114967-8130f3a36994",
     listings:"https://images.unsplash.com/photo-1572120360610-d971b9d7767c",
     agents:"https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
